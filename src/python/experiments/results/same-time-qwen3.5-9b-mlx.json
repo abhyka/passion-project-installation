@@ -1,0 +1,98 @@
+{
+  "model": "mlx-community/Qwen3.5-9B-MLX-4bit",
+  "question": "Give five single words that describe each person, from left to right.\nReply with JSON only, in this form:\n{\"people\": [{\"keywords\": [\"word\", \"word\", \"word\", \"word\", \"word\"]}]}",
+  "pairs": [
+    {
+      "same time": 7.1,
+      "same time valid": 2,
+      "same time characters": [
+        172,
+        161
+      ],
+      "in turns": 9.96,
+      "in turns valid": 2,
+      "in turns characters": [
+        172,
+        161
+      ],
+      "same answers": [
+        true,
+        true
+      ]
+    },
+    {
+      "in turns": 14.41,
+      "in turns valid": 2,
+      "in turns characters": [
+        172,
+        408
+      ],
+      "same time": 11.67,
+      "same time valid": 2,
+      "same time characters": [
+        172,
+        408
+      ],
+      "same answers": [
+        true,
+        true
+      ]
+    },
+    {
+      "same time": 9.73,
+      "same time valid": 2,
+      "same time characters": [
+        172,
+        309
+      ],
+      "in turns": 12.59,
+      "in turns valid": 2,
+      "in turns characters": [
+        172,
+        309
+      ],
+      "same answers": [
+        true,
+        true
+      ]
+    },
+    {
+      "in turns": 10.05,
+      "in turns valid": 2,
+      "in turns characters": [
+        172,
+        167
+      ],
+      "same time": 7.33,
+      "same time valid": 2,
+      "same time characters": [
+        172,
+        166
+      ],
+      "same answers": [
+        true,
+        false
+      ]
+    },
+    {
+      "same time": 7.6,
+      "same time valid": 2,
+      "same time characters": [
+        172,
+        166
+      ],
+      "in turns": 10.46,
+      "in turns valid": 2,
+      "in turns characters": [
+        172,
+        166
+      ],
+      "same answers": [
+        true,
+        true
+      ]
+    }
+  ],
+  "median seconds in turns": 10.46,
+  "median seconds same time": 7.6
+}

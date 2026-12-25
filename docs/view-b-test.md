@@ -38,7 +38,8 @@ Run on a MacBook Air M3 with 16 GB of memory.
 - **Same model, different answers:** Gemma named far fewer actions in Ollama than
   in MLX. The two use differently compressed versions, but the cause is not known.
 - **Timing:** the Mac ran on battery and did other light work during the test, so
-  the times are approximate.
+  the times are approximate. Six photos repeated on power with Qwen3.5 in MLX were
+  about 10% faster.
 
 The photos and the descriptions of people stay on the test computer and are not
 published.
