@@ -1,0 +1,130 @@
+{
+  "backend": "ollama",
+  "model": "qwen3-vl:4b-instruct",
+  "median_load_seconds": 1.28,
+  "median_answer_seconds": 6.85,
+  "median_tokens_per_second": 31.9,
+  "memory_gb": 3.69,
+  "answers": [
+    {
+      "round": 1,
+      "image": "shapes",
+      "seconds": 6.0,
+      "tokens": 11,
+      "tokens_per_second": 34.5,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 1,
+      "image": "text",
+      "seconds": 5.47,
+      "tokens": 10,
+      "tokens_per_second": 30.8,
+      "answer": "SEEN TWICE\nROOM 42"
+    },
+    {
+      "round": 1,
+      "image": "pose",
+      "seconds": 6.44,
+      "tokens": 42,
+      "tokens_per_second": 32.2,
+      "answer": "The stick figure stands with both arms extended diagonally outward—left arm angled upward and to the left, right arm angled upward and to the right—creating a dynamic, open, or celebratory pose."
+    },
+    {
+      "round": 1,
+      "image": "table",
+      "seconds": 9.84,
+      "tokens": 150,
+      "tokens_per_second": 31.9,
+      "answer": "This is a minimalist, stylized illustration of a simple table setting, likely in a kitchen or dining area.\n\n**What’s in the scene:**\n- A **white bowl** with a **light beige or tan interior**, sitting on a **brown surface** (likely a table or countertop).\n- A **solid green rectangle** to the right of the bowl, which could be a **glass, cup, or small container** — its simple shape suggests it’s meant to be a placeholder or a stylized object.\n- The background is split horizontally: a **light blue upper section** (perhaps a wall or ceiling) and the **brown lower section** (the table).\n\n**What meal might it be?**\nThe bowl’s shape and"
+    },
+    {
+      "round": 1,
+      "image": "red_figures",
+      "seconds": 10.04,
+      "tokens": 149,
+      "tokens_per_second": 31.8,
+      "answer": "This minimalist image could be interpreted as a **symbol of connection or duality through unity**.\n\nThe two black triangles, each topped with a circle, resemble stylized figures or abstract human forms facing each other. Their shared gaze toward the large red circle — which could represent the sun, a heart, or a central idea — suggests mutual focus, partnership, or shared purpose. The symmetry and simplicity evoke harmony, balance, and the idea that two entities can come together to form a powerful, unified whole. The red circle may symbolize passion, energy, or a common goal, while the black shapes represent grounded, intentional beings. Together, they form a visual metaphor for collaboration, partnership, or the merging of two forces into something greater."
+    },
+    {
+      "round": 2,
+      "image": "shapes",
+      "seconds": 5.66,
+      "tokens": 11,
+      "tokens_per_second": 34.8,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 2,
+      "image": "text",
+      "seconds": 5.74,
+      "tokens": 10,
+      "tokens_per_second": 35.1,
+      "answer": "SEEN TWICE\nROOM 42"
+    },
+    {
+      "round": 2,
+      "image": "pose",
+      "seconds": 6.85,
+      "tokens": 42,
+      "tokens_per_second": 32.5,
+      "answer": "The stick figure stands with both arms extended diagonally outward—left arm angled upward and to the left, right arm angled upward and to the right—creating a dynamic, open, or celebratory pose."
+    },
+    {
+      "round": 2,
+      "image": "table",
+      "seconds": 10.37,
+      "tokens": 150,
+      "tokens_per_second": 31.8,
+      "answer": "This is a minimalist, stylized illustration of a simple table setting, likely in a kitchen or dining area.\n\n**What’s in the scene:**\n- A **white bowl** with a **light beige or tan interior**, sitting on a **brown surface** (likely a table or countertop).\n- A **solid green rectangle** to the right of the bowl, which could be a **glass, cup, or small container** — its simple shape suggests it’s meant to be a placeholder or a stylized object.\n- The background is split horizontally: a **light blue upper section** (perhaps a wall or ceiling) and the **brown lower section** (the table).\n\n**What meal might it be?**\nThe bowl’s shape and"
+    },
+    {
+      "round": 2,
+      "image": "red_figures",
+      "seconds": 10.79,
+      "tokens": 149,
+      "tokens_per_second": 29.6,
+      "answer": "This minimalist image could be interpreted as a **symbol of connection or duality through unity**.\n\nThe two black triangles, each topped with a circle, resemble stylized figures or abstract human forms facing each other. Their shared gaze toward the large red circle — which could represent the sun, a heart, or a central idea — suggests mutual focus, partnership, or shared purpose. The symmetry and simplicity evoke harmony, balance, and the idea that two entities can come together to form a powerful, unified whole. The red circle may symbolize passion, energy, or a common goal, while the black shapes represent grounded, intentional beings. Together, they form a visual metaphor for collaboration, partnership, or the merging of two forces into something greater."
+    },
+    {
+      "round": 3,
+      "image": "shapes",
+      "seconds": 6.17,
+      "tokens": 11,
+      "tokens_per_second": 29.6,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 3,
+      "image": "text",
+      "seconds": 6.14,
+      "tokens": 10,
+      "tokens_per_second": 34.9,
+      "answer": "SEEN TWICE\nROOM 42"
+    },
+    {
+      "round": 3,
+      "image": "pose",
+      "seconds": 7.26,
+      "tokens": 42,
+      "tokens_per_second": 32.2,
+      "answer": "The stick figure stands with both arms extended diagonally outward—left arm angled upward and to the left, right arm angled upward and to the right—creating a dynamic, open, or celebratory pose."
+    },
+    {
+      "round": 3,
+      "image": "table",
+      "seconds": 11.34,
+      "tokens": 150,
+      "tokens_per_second": 28.2,
+      "answer": "This is a minimalist, stylized illustration of a simple table setting, likely in a kitchen or dining area.\n\n**What’s in the scene:**\n- A **white bowl** with a **light beige or tan interior**, sitting on a **brown surface** (likely a table or countertop).\n- A **solid green rectangle** to the right of the bowl, which could be a **glass, cup, or small container** — its simple shape suggests it’s meant to be a placeholder or a stylized object.\n- The background is split horizontally: a **light blue upper section** (perhaps a wall or ceiling) and the **brown lower section** (the table).\n\n**What meal might it be?**\nThe bowl’s shape and"
+    },
+    {
+      "round": 3,
+      "image": "red_figures",
+      "seconds": 10.85,
+      "tokens": 149,
+      "tokens_per_second": 31.5,
+      "answer": "This minimalist image could be interpreted as a **symbol of connection or duality through unity**.\n\nThe two black triangles, each topped with a circle, resemble stylized figures or abstract human forms facing each other. Their shared gaze toward the large red circle — which could represent the sun, a heart, or a central idea — suggests mutual focus, partnership, or shared purpose. The symmetry and simplicity evoke harmony, balance, and the idea that two entities can come together to form a powerful, unified whole. The red circle may symbolize passion, energy, or a common goal, while the black shapes represent grounded, intentional beings. Together, they form a visual metaphor for collaboration, partnership, or the merging of two forces into something greater."
+    }
+  ]
+}

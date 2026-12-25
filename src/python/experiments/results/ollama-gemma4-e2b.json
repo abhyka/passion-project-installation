@@ -1,0 +1,130 @@
+{
+  "backend": "ollama",
+  "model": "gemma4:e2b",
+  "median_load_seconds": 3.58,
+  "median_answer_seconds": 1.18,
+  "median_tokens_per_second": 48.2,
+  "memory_gb": 7.43,
+  "answers": [
+    {
+      "round": 1,
+      "image": "shapes",
+      "seconds": 2.34,
+      "tokens": 10,
+      "tokens_per_second": 10.3,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 1,
+      "image": "text",
+      "seconds": 0.78,
+      "tokens": 9,
+      "tokens_per_second": 42.1,
+      "answer": "SEEN TWICE\nROOM 42"
+    },
+    {
+      "round": 1,
+      "image": "pose",
+      "seconds": 1.03,
+      "tokens": 20,
+      "tokens_per_second": 44.6,
+      "answer": "The figure is depicted standing with one arm extended upwards and the other arm extended horizontally to the side."
+    },
+    {
+      "round": 1,
+      "image": "table",
+      "seconds": 3.62,
+      "tokens": 150,
+      "tokens_per_second": 49.3,
+      "answer": "Based on the image provided, here is a description and interpretation:\n\n## Scene Description\n\nThe image is very minimalist, featuring a simple, flat, two-dimensional graphic style.\n\n* **Background:** The upper portion of the image is a plain, light **pale blue or light gray** color. The lower portion is a solid **brown or tan** color, suggesting a ground or table surface.\n* **Objects:** There are two main elements:\n    1.  A **bowl** in the center-left. It is white or cream-colored with a light tan/beige interior, suggesting it is empty or ready for food.\n    2.  A **rectangular block** on the right. It is colored a muted"
+    },
+    {
+      "round": 1,
+      "image": "red_figures",
+      "seconds": 2.82,
+      "tokens": 108,
+      "tokens_per_second": 48.2,
+      "answer": "Based on the image, here is one possible interpretation:\n\n**Interpretation:** The image appears to be a stylized, symbolic representation, possibly related to **mythology, cultural iconography, or abstract design.** The central red circle suggests a powerful, encompassing element (like the sun, a blood orb, or a deity), while the two black, pointed shapes below it resemble stylized **trees, horns, or perhaps abstract figures/masks.** The overall impression is striking, perhaps evoking themes of **power, duality, nature, or a dramatic scene.**"
+    },
+    {
+      "round": 2,
+      "image": "shapes",
+      "seconds": 0.77,
+      "tokens": 10,
+      "tokens_per_second": 52.9,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 2,
+      "image": "text",
+      "seconds": 1.0,
+      "tokens": 9,
+      "tokens_per_second": 21.1,
+      "answer": "SEEN TWICE\nROOM 42"
+    },
+    {
+      "round": 2,
+      "image": "pose",
+      "seconds": 1.18,
+      "tokens": 20,
+      "tokens_per_second": 32.1,
+      "answer": "The figure is depicted standing with one arm extended upwards and the other arm extended horizontally to the side."
+    },
+    {
+      "round": 2,
+      "image": "table",
+      "seconds": 2.7,
+      "tokens": 150,
+      "tokens_per_second": 70.2,
+      "answer": "Based on the image provided, here is a description and interpretation:\n\n## Scene Description\n\nThe image is very minimalist, featuring a simple, flat, two-dimensional graphic style.\n\n* **Background:** The upper portion of the image is a plain, light **pale blue or light gray** color. The lower portion is a solid **brown or tan** color, suggesting a ground or table surface.\n* **Objects:** There are two main elements:\n    1. **A Bowl:** On the left, there is a large, white, curved object resembling a **bowl** (perhaps ceramic or a simple dish).\n    2. **A Rectangle:** On the right, there is a vertical, dark **teal or dark green rectangle"
+    },
+    {
+      "round": 2,
+      "image": "red_figures",
+      "seconds": 2.44,
+      "tokens": 108,
+      "tokens_per_second": 57.5,
+      "answer": "Based on the image, here is one possible interpretation:\n\n**Interpretation:** The image appears to be a stylized, symbolic representation, possibly related to **mythology, cultural iconography, or abstract design.** The central red circle suggests a powerful, encompassing element (like the sun, a blood orb, or a deity), while the two black, pointed shapes below it resemble stylized **trees, horns, or perhaps abstract figures/masks.** The overall impression is striking, perhaps evoking themes of **power, duality, nature, or a dramatic scene.**"
+    },
+    {
+      "round": 3,
+      "image": "shapes",
+      "seconds": 0.75,
+      "tokens": 10,
+      "tokens_per_second": 53.8,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 3,
+      "image": "text",
+      "seconds": 1.0,
+      "tokens": 9,
+      "tokens_per_second": 21.2,
+      "answer": "SEEN TWICE\nROOM 42"
+    },
+    {
+      "round": 3,
+      "image": "pose",
+      "seconds": 1.13,
+      "tokens": 20,
+      "tokens_per_second": 34.7,
+      "answer": "The figure is depicted standing with one arm extended upwards and the other arm extended horizontally to the side."
+    },
+    {
+      "round": 3,
+      "image": "table",
+      "seconds": 2.73,
+      "tokens": 150,
+      "tokens_per_second": 68.8,
+      "answer": "Based on the image provided, here is a description and interpretation:\n\n## Scene Description\n\nThe image is very minimalist, featuring a simple, flat, two-dimensional graphic style.\n\n* **Background:** The upper portion of the image is a plain, light **pale blue or light gray** color. The lower portion is a solid **brown or tan** color, suggesting a ground or table surface.\n* **Objects:** There are two main elements:\n    1. **A Bowl:** On the left, there is a large, white, curved object resembling a **bowl** (perhaps ceramic or a simple dish).\n    2. **A Rectangle:** On the right, there is a vertical, rectangular shape colored a **dark teal"
+    },
+    {
+      "round": 3,
+      "image": "red_figures",
+      "seconds": 2.56,
+      "tokens": 123,
+      "tokens_per_second": 61.8,
+      "answer": "Based on the image, here is one possible interpretation:\n\n**Interpretation:** The image appears to be a stylized, symbolic representation, possibly related to **mythology, heraldry, or abstract design.** The central red circle suggests a powerful, encompassing element (like the sun, a blood orb, or a celestial body), while the two black, pointed structures below resemble stylized **trees, pillars, or perhaps abstract figures/masks.** The overall impression is one of **contrast** (red vs. black) and **symmetry**, suggesting themes of duality, balance, or a relationship between a central force and supporting elements."
+    }
+  ]
+}
