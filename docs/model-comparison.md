@@ -28,6 +28,9 @@ The full answers are in `src/python/experiments/results/`.
   "eastern" models. That needs more images and questions made for it.
 - Ollama and MLX use differently compressed versions of each model, and they
   measure memory in different ways.
+- On a Mac, the default `gemma4:e2b` in Ollama is an MLX build itself (nvfp4).
+  So the Gemma rows compare two ways of running MLX, not MLX with Ollama's
+  usual engine. Qwen3-VL did use Ollama's usual format (GGUF, Q4_K_M).
 - For the pose, a dedicated pose tracker is probably a better fit than a vision
   model. This has not been tested yet.
 
