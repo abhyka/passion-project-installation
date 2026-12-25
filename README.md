@@ -45,6 +45,84 @@ npm test             # run the tests
 npm run lint         # check the code
 ```
 
+## Vision models
+
+The models run on the Mac itself, so no images are sent to the internet. There are
+two ways to run them: [Ollama](https://ollama.com) and
+[MLX](https://github.com/Blaizzy/mlx-vlm) (Apple chips only). Only MLX can read video here.
+
+| Model | Name in Ollama | Name in MLX | Download |
+| --- | --- | --- | --- |
+| Qwen3.5 9B | `qwen3.5:9b-q4_K_M` | `mlx-community/Qwen3.5-9B-MLX-4bit` | about 6 GB each |
+| Gemma 4 E4B | `gemma4:e4b-it-q4_K_M` | `mlx-community/gemma-4-e4b-it-4bit` | 5 to 7 GB each |
+
+### Activate
+
+```bash
+brew install ollama
+cd src/python && uv sync --group compare   # installs MLX and the Ollama package
+```
+
+Start Ollama in its own terminal and leave it open (Ctrl+C stops it):
+
+```bash
+ollama serve
+```
+
+Download a model for Ollama. MLX downloads its models by itself on first use.
+
+```bash
+ollama pull qwen3.5:9b-q4_K_M
+```
+
+With 16 GB of memory, load one model at a time and keep the Mac plugged in.
+
+### Use
+
+Run these from `src/python`. Ask about your own images or video clips, in MLX:
+
+```bash
+uv run --group compare python experiments/ask_clip.py photo.png dance.mp4
+```
+
+The questions are in `QUESTIONS` in that file. Keep clips to about 4 seconds, because
+longer ones are much slower.
+
+Ask about one image in Ollama:
+
+```bash
+ollama run qwen3.5:9b-q4_K_M --think=false "What is this person doing? ./photo.png"
+ollama ps                       # which model is loaded
+ollama stop qwen3.5:9b-q4_K_M   # free the memory
+```
+
+### Test
+
+| Test | Command, from `src/python` |
+| --- | --- |
+| Drawings, any model | `uv run --group compare python experiments/compare_models.py mlx MODEL` (or `ollama MODEL`) |
+| People in photos, all models | `bash experiments/run_people_test.sh RUN_NAME` |
+| Scores of a people test | `uv run --group compare python experiments/score_people.py RUN_NAME` |
+| Stick figure videos | `uv run --group compare python experiments/test_video.py` |
+| A and B at the same time | `uv run --group compare python experiments/test_same_time.py` |
+
+The people test and the A and B test need the photos from [docs/datasets.md](docs/datasets.md)
+in `data/har/`. The photo report is saved as `data/RUN_NAME.html`. The `data/` folder is
+not in git: never commit photos or descriptions of people.
+
+### Try another model
+
+1. Find a model that can read images, in the [Ollama library](https://ollama.com/search?c=vision)
+   or at [mlx-community](https://huggingface.co/mlx-community). Choose a download below about
+   7 GB for a Mac with 16 GB of memory.
+2. Try it on one image: add `--model mlx-community/NAME` to the `ask_clip.py` command, or use
+   `ollama run NAME`.
+3. For the full test, add a `test_model ollama NAME` or `test_model mlx NAME` line to
+   `experiments/run_people_test.sh`.
+
+Results so far: [drawings](docs/model-comparison.md), [people](docs/view-b-test.md) and
+[video](docs/video-test.md).
+
 ## On site
 
 Physical setup, wiring, calibration, start and stop steps. To be written.
