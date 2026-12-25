@@ -61,7 +61,7 @@ def is_complete(person):
     return (
         all(person.get(field) for field in FIELDS)
         and isinstance(keywords, list)
-        and len(keywords) == 5
+        and len(keywords) >= 5
     )
 
 
