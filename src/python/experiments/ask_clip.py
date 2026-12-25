@@ -15,9 +15,17 @@ from mlx_vlm.prompt_utils import apply_chat_template
 from test_same_time import QUESTION as KEYWORDS
 from test_video import MODEL, SAMPLE_FPS
 
+AS_JSON = """
+Reply with JSON only, in this form:
+{"people": [{"keywords": ["word", "word", "word", "word", "word"]}]}"""
+
 QUESTIONS = {
     "open": "What is happening here? Answer in one full sentence.",
     "keywords": KEYWORDS,
+    "movement": "Look at how each person moves. Give five single words for what the "
+    "movement expresses." + AS_JSON,
+    "feeling": "Look at how each person moves. What might they be feeling, and why might "
+    "they move like this? Give five single words for each person." + AS_JSON,
 }
 
 
