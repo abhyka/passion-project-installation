@@ -1,0 +1,130 @@
+{
+  "backend": "mlx",
+  "model": "mlx-community/Qwen3-VL-4B-Instruct-4bit",
+  "median_load_seconds": 0.87,
+  "median_answer_seconds": 3.36,
+  "median_tokens_per_second": 38.0,
+  "memory_gb": 3.81,
+  "answers": [
+    {
+      "round": 1,
+      "image": "shapes",
+      "seconds": 5.77,
+      "tokens": 11,
+      "tokens_per_second": 39.8,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 1,
+      "image": "text",
+      "seconds": 2.57,
+      "tokens": 4,
+      "tokens_per_second": 48.6,
+      "answer": "sentence\n4"
+    },
+    {
+      "round": 1,
+      "image": "pose",
+      "seconds": 3.2,
+      "tokens": 26,
+      "tokens_per_second": 37.9,
+      "answer": "The stick figure stands upright with both arms raised and extended diagonally outward, as if waving or gesturing energetically."
+    },
+    {
+      "round": 1,
+      "image": "table",
+      "seconds": 6.69,
+      "tokens": 150,
+      "tokens_per_second": 36.3,
+      "answer": "Based on the image provided, here's a description of the scene and a plausible interpretation:\n\n**Scene Description:**\nThe image is a simple, stylized illustration. It depicts a flat, two-dimensional scene with a clear horizontal division:\n- The top half is a light, pale blue, suggesting a sky or a plain background.\n- The bottom half is a solid brown, representing a table or countertop.\n- On the brown surface, there are two objects:\n  1.  A white bowl with a light beige or tan interior. The bowl is open and appears to be empty or contain a very light-colored substance (perhaps a base or a very thin layer of something).\n  2.  A tall, dark green rectangular object,"
+    },
+    {
+      "round": 1,
+      "image": "red_figures",
+      "seconds": 6.72,
+      "tokens": 150,
+      "tokens_per_second": 36.2,
+      "answer": "This minimalist image — a red circle with two black triangles pointing downward, each with a black dot at the top — could be interpreted as a **symbol of a face or a figure with a head and two legs**.\n\nOne interpretation:  \n**It represents a simplified, abstract human form — perhaps a child or a figure of innocence — looking down or toward the ground.** The red circle could symbolize a head or a heart, while the triangles suggest legs or a stance. The black dots might be eyes or pupils. The downward orientation could imply humility, submission, or a sense of grounding.\n\nAlternatively, it could be seen as a **symbol of a “sacred” or “spiritual” presence** — the red circle evokes"
+    },
+    {
+      "round": 2,
+      "image": "shapes",
+      "seconds": 2.85,
+      "tokens": 11,
+      "tokens_per_second": 40.1,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 2,
+      "image": "text",
+      "seconds": 2.69,
+      "tokens": 4,
+      "tokens_per_second": 48.9,
+      "answer": "sentence\n4"
+    },
+    {
+      "round": 2,
+      "image": "pose",
+      "seconds": 3.31,
+      "tokens": 26,
+      "tokens_per_second": 38.1,
+      "answer": "The stick figure stands upright with both arms raised and extended diagonally outward, as if waving or gesturing energetically."
+    },
+    {
+      "round": 2,
+      "image": "table",
+      "seconds": 6.78,
+      "tokens": 150,
+      "tokens_per_second": 36.3,
+      "answer": "Based on the image provided, here's a description of the scene and a plausible interpretation:\n\n**Scene Description:**\nThe image is a simple, stylized illustration. It depicts a flat, two-dimensional scene with a clear horizontal division:\n- The top half is a light, pale blue, suggesting a sky or a plain background.\n- The bottom half is a solid brown, representing a table or countertop.\n- On the brown surface, there are two objects:\n  1.  A white bowl with a light beige or tan interior. The bowl is open and appears to be empty or contain a very light-colored substance (perhaps a base or a very thin layer of something).\n  2.  A tall, dark green rectangular object,"
+    },
+    {
+      "round": 2,
+      "image": "red_figures",
+      "seconds": 6.77,
+      "tokens": 150,
+      "tokens_per_second": 36.3,
+      "answer": "This minimalist image — a red circle with two black triangles pointing downward, each with a black dot at the top — could be interpreted as a **symbol of a face or a figure with a head and two legs**.\n\nOne interpretation:  \n**It represents a simplified, abstract human form — perhaps a child or a figure of innocence — looking down or toward the ground.** The red circle could symbolize a head or a heart, while the triangles suggest legs or a stance. The black dots might be eyes or pupils. The downward orientation could imply humility, submission, or a sense of grounding.\n\nAlternatively, it could be seen as a **symbol of a “sacred” or “spiritual” presence** — the red circle evokes"
+    },
+    {
+      "round": 3,
+      "image": "shapes",
+      "seconds": 2.9,
+      "tokens": 11,
+      "tokens_per_second": 40.4,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 3,
+      "image": "text",
+      "seconds": 2.74,
+      "tokens": 4,
+      "tokens_per_second": 48.9,
+      "answer": "sentence\n4"
+    },
+    {
+      "round": 3,
+      "image": "pose",
+      "seconds": 3.36,
+      "tokens": 26,
+      "tokens_per_second": 38.0,
+      "answer": "The stick figure stands upright with both arms raised and extended diagonally outward, as if waving or gesturing energetically."
+    },
+    {
+      "round": 3,
+      "image": "table",
+      "seconds": 6.82,
+      "tokens": 150,
+      "tokens_per_second": 36.2,
+      "answer": "Based on the image provided, here's a description of the scene and a plausible interpretation:\n\n**Scene Description:**\nThe image is a simple, stylized illustration. It depicts a flat, two-dimensional scene with a clear horizontal division:\n- The top half is a light, pale blue, suggesting a sky or a plain background.\n- The bottom half is a solid brown, representing a table or countertop.\n- On the brown surface, there are two objects:\n  1.  A white bowl with a light beige or tan interior. The bowl is open and appears to be empty or contain a very light-colored substance (perhaps a base or a very thin layer of something).\n  2.  A tall, dark green rectangular object,"
+    },
+    {
+      "round": 3,
+      "image": "red_figures",
+      "seconds": 6.8,
+      "tokens": 150,
+      "tokens_per_second": 36.3,
+      "answer": "This minimalist image — a red circle with two black triangles pointing downward, each with a black dot at the top — could be interpreted as a **symbol of a face or a figure with a head and two legs**.\n\nOne interpretation:  \n**It represents a simplified, abstract human form — perhaps a child or a figure of innocence — looking down or toward the ground.** The red circle could symbolize a head or a heart, while the triangles suggest legs or a stance. The black dots might be eyes or pupils. The downward orientation could imply humility, submission, or a sense of grounding.\n\nAlternatively, it could be seen as a **symbol of a “sacred” or “spiritual” presence** — the red circle evokes"
+    }
+  ]
+}

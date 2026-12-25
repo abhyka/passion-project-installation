@@ -6,6 +6,11 @@ requires-python = ">=3.15"
 dependencies = []
 
 [dependency-groups]
+compare = [
+    "mlx-vlm>=0.8",
+    "ollama>=0.6.5",
+    "pillow>=13.0.0",
+]
 dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",

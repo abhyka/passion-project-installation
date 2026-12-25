@@ -1,0 +1,130 @@
+{
+  "backend": "mlx",
+  "model": "mlx-community/gemma-4-e2b-it-4bit",
+  "median_load_seconds": 1.66,
+  "median_answer_seconds": 1.05,
+  "median_tokens_per_second": 63.0,
+  "memory_gb": 4.13,
+  "answers": [
+    {
+      "round": 1,
+      "image": "shapes",
+      "seconds": 1.8,
+      "tokens": 11,
+      "tokens_per_second": 65.0,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 1,
+      "image": "text",
+      "seconds": 0.82,
+      "tokens": 9,
+      "tokens_per_second": 67.4,
+      "answer": "SEEN TWICE ROOM 42"
+    },
+    {
+      "round": 1,
+      "image": "pose",
+      "seconds": 1.04,
+      "tokens": 21,
+      "tokens_per_second": 63.0,
+      "answer": "The figure is depicted with both arms extended upwards and outwards in a gesture that suggests reaching or triumph."
+    },
+    {
+      "round": 1,
+      "image": "table",
+      "seconds": 3.24,
+      "tokens": 150,
+      "tokens_per_second": 59.3,
+      "answer": "This image is a very minimalist, abstract representation, likely a diagram or a simplified icon rather than a detailed scene.\n\n**Description of the Scene:**\n\nThe image consists of a flat surface divided into two main horizontal sections:\n\n1.  **The Background/Surface:** The majority of the image is a light, neutral color (pale blue-gray or light gray).\n2.  **The Foreground/Tabletop:** Below the light area, there is a distinct brown/tan color, suggesting a table or countertop.\n3.  **Objects:** On this surface, there are two main elements:\n    *   **A Bowl:** On the left, there is a large, shallow, curved object resembling a bowl. It is"
+    },
+    {
+      "round": 1,
+      "image": "red_figures",
+      "seconds": 3.2,
+      "tokens": 150,
+      "tokens_per_second": 59.8,
+      "answer": "This image is a **symbol or emblem**.\n\n**Interpretation:**\n\nThe image depicts a large, solid **red circle** (perhaps representing a sun, a target, or a core entity) from which **two black, pointed shapes** (resembling stylized legs, horns, or perhaps abstract figures) are emerging or supporting the circle.\n\nOne possible interpretation is that it symbolizes **support, emergence, or a connection between a central force and two distinct entities or principles.** For example, it could represent:\n\n* **A foundation or origin:** The two figures are the source from which something significant (the red circle) is manifested.\n* **Duality or Balance:** The two figures might represent opposing or complementary forces that together create the whole"
+    },
+    {
+      "round": 2,
+      "image": "shapes",
+      "seconds": 0.9,
+      "tokens": 11,
+      "tokens_per_second": 65.5,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 2,
+      "image": "text",
+      "seconds": 0.83,
+      "tokens": 9,
+      "tokens_per_second": 67.5,
+      "answer": "SEEN TWICE ROOM 42"
+    },
+    {
+      "round": 2,
+      "image": "pose",
+      "seconds": 1.05,
+      "tokens": 21,
+      "tokens_per_second": 63.2,
+      "answer": "The figure is depicted with both arms extended upwards and outwards in a gesture that suggests reaching or triumph."
+    },
+    {
+      "round": 2,
+      "image": "table",
+      "seconds": 3.2,
+      "tokens": 150,
+      "tokens_per_second": 59.7,
+      "answer": "This image is a very minimalist, abstract representation, likely a diagram or a simplified icon rather than a detailed scene.\n\n**Description of the Scene:**\n\nThe image consists of a flat surface divided into two main horizontal sections:\n\n1.  **The Background/Surface:** The majority of the image is a light, neutral color (pale blue-gray or light gray).\n2.  **The Foreground/Tabletop:** Below the light area, there is a distinct brown/tan color, suggesting a table or countertop.\n3.  **Objects:** On this surface, there are two main elements:\n    *   **A Bowl:** On the left, there is a large, shallow, curved object resembling a bowl. It is"
+    },
+    {
+      "round": 2,
+      "image": "red_figures",
+      "seconds": 3.19,
+      "tokens": 150,
+      "tokens_per_second": 59.8,
+      "answer": "This image is a **symbol or emblem**.\n\n**Interpretation:**\n\nThe image depicts a large, solid **red circle** (perhaps representing a sun, a target, or a core entity) from which **two black, pointed shapes** (resembling stylized legs, horns, or perhaps abstract figures) are emerging or supporting the circle.\n\nOne possible interpretation is that it symbolizes **support, emergence, or a connection between a central force and two distinct entities or principles.** For example, it could represent:\n\n* **A foundation or origin:** The two figures are the source from which something significant (the red circle) is manifested.\n* **Duality or Balance:** The two figures might represent opposing or complementary forces that together create the whole"
+    },
+    {
+      "round": 3,
+      "image": "shapes",
+      "seconds": 0.9,
+      "tokens": 11,
+      "tokens_per_second": 65.7,
+      "answer": "There are three red circles and two blue squares."
+    },
+    {
+      "round": 3,
+      "image": "text",
+      "seconds": 0.83,
+      "tokens": 9,
+      "tokens_per_second": 67.3,
+      "answer": "SEEN TWICE ROOM 42"
+    },
+    {
+      "round": 3,
+      "image": "pose",
+      "seconds": 1.04,
+      "tokens": 21,
+      "tokens_per_second": 61.3,
+      "answer": "The figure is depicted with both arms extended upwards and outwards in a gesture that suggests reaching or triumph."
+    },
+    {
+      "round": 3,
+      "image": "table",
+      "seconds": 3.22,
+      "tokens": 150,
+      "tokens_per_second": 59.6,
+      "answer": "This image is a very minimalist, abstract representation, likely a diagram or a simplified icon rather than a detailed scene.\n\n**Description of the Scene:**\n\nThe image consists of a flat surface divided into two main horizontal sections:\n\n1.  **The Background/Surface:** The majority of the image is a light, neutral color (pale blue-gray or light gray).\n2.  **The Foreground/Tabletop:** Below the light area, there is a distinct brown/tan color, suggesting a table or countertop.\n3.  **Objects:** On this surface, there are two main elements:\n    *   **A Bowl:** On the left, there is a large, shallow, curved object resembling a bowl. It is"
+    },
+    {
+      "round": 3,
+      "image": "red_figures",
+      "seconds": 3.19,
+      "tokens": 150,
+      "tokens_per_second": 59.9,
+      "answer": "This image is a **symbol or emblem**.\n\n**Interpretation:**\n\nThe image depicts a large, solid **red circle** (perhaps representing a sun, a target, or a core entity) from which **two black, pointed shapes** (resembling stylized legs, horns, or perhaps abstract figures) are emerging or supporting the circle.\n\nOne possible interpretation is that it symbolizes **support, emergence, or a connection between a central force and two distinct entities or principles.** For example, it could represent:\n\n* **A foundation or origin:** The two figures are the source from which something significant (the red circle) is manifested.\n* **Duality or Balance:** The two figures might represent opposing or complementary forces that together create the whole"
+    }
+  ]
+}
