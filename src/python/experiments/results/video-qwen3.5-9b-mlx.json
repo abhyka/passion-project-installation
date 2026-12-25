@@ -1,0 +1,203 @@
+{
+  "model": "mlx-community/Qwen3.5-9B-MLX-4bit",
+  "questions": {
+    "open": "What is the stick figure doing? Answer in one short sentence.",
+    "detailed": "Describe in one sentence how the arms, legs and whole body of the stick figure move, and in which direction. If a part stays still, say so."
+  },
+  "sample_fps": 2,
+  "memory_gb": 6.88,
+  "answers": [
+    {
+      "action": "walk right",
+      "input": "video",
+      "question": "open",
+      "seconds": 5.39,
+      "prompt_tokens": 637,
+      "answer": "walking"
+    },
+    {
+      "action": "walk right",
+      "input": "video",
+      "question": "detailed",
+      "seconds": 7.49,
+      "prompt_tokens": 656,
+      "answer": "The stick figure's arms and legs move from a straight position to a bent position, and then back to a straight position, while the whole body moves from the left side of the screen to the right side."
+    },
+    {
+      "action": "walk right",
+      "input": "still",
+      "question": "open",
+      "seconds": 2.68,
+      "prompt_tokens": 223,
+      "answer": "walking"
+    },
+    {
+      "action": "walk right",
+      "input": "still",
+      "question": "detailed",
+      "seconds": 4.2,
+      "prompt_tokens": 242,
+      "answer": "The stick figure\u2019s arms are fixed in a V-shape above the head, its legs are splayed wide apart in a static stance, and its whole body remains motionless with no indication of movement or direction."
+    },
+    {
+      "action": "walk left",
+      "input": "video",
+      "question": "open",
+      "seconds": 5.64,
+      "prompt_tokens": 637,
+      "answer": "walking"
+    },
+    {
+      "action": "walk left",
+      "input": "video",
+      "question": "detailed",
+      "seconds": 6.48,
+      "prompt_tokens": 656,
+      "answer": "The stick figure's arms and legs move in a circular motion, while the whole body moves from right to left."
+    },
+    {
+      "action": "walk left",
+      "input": "still",
+      "question": "open",
+      "seconds": 2.59,
+      "prompt_tokens": 223,
+      "answer": "walking"
+    },
+    {
+      "action": "walk left",
+      "input": "still",
+      "question": "detailed",
+      "seconds": 5.16,
+      "prompt_tokens": 242,
+      "answer": "The stick figure\u2019s arms are fixed in a V-shape above the head, its legs are splayed wide apart in a static stance, and its whole body remains motionless with no indication of movement or direction."
+    },
+    {
+      "action": "wave",
+      "input": "video",
+      "question": "open",
+      "seconds": 5.56,
+      "prompt_tokens": 637,
+      "answer": "standing"
+    },
+    {
+      "action": "wave",
+      "input": "video",
+      "question": "detailed",
+      "seconds": 6.82,
+      "prompt_tokens": 656,
+      "answer": "The stick figure's arms and legs stay still, and the whole body moves up and down."
+    },
+    {
+      "action": "wave",
+      "input": "still",
+      "question": "open",
+      "seconds": 3.05,
+      "prompt_tokens": 223,
+      "answer": "walking"
+    },
+    {
+      "action": "wave",
+      "input": "still",
+      "question": "detailed",
+      "seconds": 5.72,
+      "prompt_tokens": 242,
+      "answer": "The stick figure\u2019s arms are fixed in a static, outstretched position with no movement, while its legs remain straight and stationary, anchoring the body upright without any motion or directional change."
+    },
+    {
+      "action": "jump",
+      "input": "video",
+      "question": "open",
+      "seconds": 6.21,
+      "prompt_tokens": 637,
+      "answer": "walking"
+    },
+    {
+      "action": "jump",
+      "input": "video",
+      "question": "detailed",
+      "seconds": 7.63,
+      "prompt_tokens": 656,
+      "answer": "The stick figure's arms and legs move in a circular motion, while the whole body remains still."
+    },
+    {
+      "action": "jump",
+      "input": "still",
+      "question": "open",
+      "seconds": 3.53,
+      "prompt_tokens": 223,
+      "answer": "walking"
+    },
+    {
+      "action": "jump",
+      "input": "still",
+      "question": "detailed",
+      "seconds": 6.08,
+      "prompt_tokens": 242,
+      "answer": "The stick figure\u2019s arms are fixed in a V-shape above the head, its legs are splayed wide apart in a static stance, and its whole body remains completely still with no motion or direction indicated."
+    },
+    {
+      "action": "squat",
+      "input": "video",
+      "question": "open",
+      "seconds": 6.58,
+      "prompt_tokens": 637,
+      "answer": "standing"
+    },
+    {
+      "action": "squat",
+      "input": "video",
+      "question": "detailed",
+      "seconds": 7.4,
+      "prompt_tokens": 656,
+      "answer": "The stick figure's arms and legs move in a circular motion, while the whole body remains still."
+    },
+    {
+      "action": "squat",
+      "input": "still",
+      "question": "open",
+      "seconds": 3.44,
+      "prompt_tokens": 223,
+      "answer": "jumping"
+    },
+    {
+      "action": "squat",
+      "input": "still",
+      "question": "detailed",
+      "seconds": 7.69,
+      "prompt_tokens": 242,
+      "answer": "The stick figure\u2019s arms are raised and bent at the elbows, with hands near the head, suggesting a dynamic or expressive pose; the legs are straight and together, indicating stability or readiness to move forward; the whole body appears upright and centered, with no indication of motion or direction\u2014suggesting a static, balanced stance."
+    },
+    {
+      "action": "stand",
+      "input": "video",
+      "question": "open",
+      "seconds": 6.32,
+      "prompt_tokens": 637,
+      "answer": "standing"
+    },
+    {
+      "action": "stand",
+      "input": "video",
+      "question": "detailed",
+      "seconds": 7.09,
+      "prompt_tokens": 656,
+      "answer": "The stick figure's arms and legs move up and down, while the whole body remains still."
+    },
+    {
+      "action": "stand",
+      "input": "still",
+      "question": "open",
+      "seconds": 3.11,
+      "prompt_tokens": 223,
+      "answer": "Standing"
+    },
+    {
+      "action": "stand",
+      "input": "still",
+      "question": "detailed",
+      "seconds": 5.58,
+      "prompt_tokens": 242,
+      "answer": "The stick figure\u2019s arms are fixed in a V-shape above the head, its legs are straight and splayed outward in a wide stance, and its whole body remains completely still with no motion or direction indicated."
+    }
+  ]
+}
