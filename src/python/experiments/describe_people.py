@@ -12,12 +12,13 @@ import random
 import statistics
 import time
 from collections import defaultdict
+from datetime import datetime
 
 import write_people_report
 from compare_models import Mlx, Ollama
 from write_people_report import DATA, FIELDS
 
-MAX_TOKENS = 700
+MAX_TOKENS = 1500
 QUESTION = """Describe every clearly visible person in this photo.
 Only describe what you can see. Do not guess names, and write "not visible" if you
 cannot see something.
@@ -76,6 +77,7 @@ def main():
     backend.load()
     backend.ask("shapes", "What is this?", 20)  # warm up, so the first photo is fair
 
+    started = datetime.now().isoformat(timespec="seconds")
     photos = choose_photos(args.per_class)
     answers = []
     for number, (name, label) in enumerate(photos, 1):
@@ -97,15 +99,17 @@ def main():
         found = "broken answer" if people is None else f"{len(people)} people"
         seconds = answers[-1]["seconds"]
         print(f"  {number}/{len(photos)} {name}: {found}, {seconds} s", flush=True)
-        save(args, backend, answers, len(photos))
+        save(args, backend, answers, len(photos), started)
         write_people_report.write(args.run)  # update the page after every photo
 
 
-def save(args, backend, answers, planned):
+def save(args, backend, answers, planned, started):
     described = [p for a in answers for p in a["people"] or []]
     result = {
         "backend": args.backend,
         "model": args.model,
+        "started": started,
+        "max_tokens": MAX_TOKENS,
         "question": QUESTION,
         "photos_planned": planned,
         "photos": len(answers),

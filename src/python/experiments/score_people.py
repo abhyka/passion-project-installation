@@ -12,7 +12,7 @@ import re
 import sys
 from collections import Counter
 
-from describe_people import DATA, FIELDS, MAX_TOKENS
+from describe_people import DATA, FIELDS
 
 ACTION_WORDS = {
     "calling": "phone|call",
@@ -42,7 +42,9 @@ def names_action(answer):
 
 def main():
     for path in sorted((DATA / "results" / sys.argv[1]).glob("*.json")):
-        answers = json.loads(path.read_text())["answers"]
+        result = json.loads(path.read_text())
+        answers = result["answers"]
+        limit = result.get("max_tokens", 700)  # the first run did not save it
         people = [person for a in answers for person in a["people"] or []]
         broken = [a for a in answers if a["people"] is None]
         missing = Counter()
@@ -57,7 +59,7 @@ def main():
         print(path.stem)
         print(f"  action named: {len(answers) - len(missed)} of {len(answers)}")
         print(f"  not named: {', '.join(missed)}")
-        cut = sum(a["tokens"] >= MAX_TOKENS for a in broken)
+        cut = sum(a["tokens"] >= limit for a in broken)
         print(f"  broken: {len(broken)}, of which cut off at the token limit: {cut}")
         print(f"  people: {len(people)}, keywords each: {dict(sorted(counts.items()))}")
         print(f"  {dict(+missing)}")

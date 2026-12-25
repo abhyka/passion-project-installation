@@ -65,7 +65,9 @@ def describe(answer, model, run):
 def write(run):
     """Write the page, also while a test is still running."""
     files = sorted((DATA / "results" / run).glob("*.json"))
-    results = sorted((json.loads(f.read_text()) for f in files), key=heading)
+    results = [json.loads(f.read_text()) for f in files]
+    # In the order they were tested, so a new model never moves the columns.
+    results.sort(key=lambda r: (r.get("started", ""), heading(r)))
     names = [heading(r) for r in results]
 
     checks = ("people counted", *FIELDS)
