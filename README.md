@@ -45,6 +45,17 @@ npm test             # run the tests
 npm run lint         # check the code
 ```
 
+## Checks
+
+```bash
+./check.sh           # everything: private files, Python and JavaScript
+./check.sh python    # one part
+```
+
+GitHub runs the same file on every pull request. The vision models are too big for
+GitHub's computers, so the automatic tests use a fake model. Tests with the real models
+run on the Mac, see [Test](#test).
+
 ## Vision models
 
 The models run on the Mac itself, so no images are sent to the internet. There are
