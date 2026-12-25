@@ -56,6 +56,17 @@ GitHub runs the same file on every pull request. The vision models are too big f
 GitHub's computers, so the automatic tests use a fake model. Tests with the real models
 run on the Mac, see [Test](#test).
 
+## Coding loop
+
+One issue at a time, with three roles. Start it in Claude Code with `/issue NUMBER`.
+
+1. The **test writer** turns the issue's "done when" lines into tests. Abh approves them.
+2. The **coder** writes code until `./check.sh` passes. It can't edit the tests.
+3. The **reviewer** is a separate Claude that comments on the pull request. Abh merges.
+
+The rules are in `CLAUDE.md`, `REVIEW.md` and `.claude/`. The reviewer is off until it is
+set up, see `.github/workflows/claude-review.yml`.
+
 ## Vision models
 
 The models run on the Mac itself, so no images are sent to the internet. There are
