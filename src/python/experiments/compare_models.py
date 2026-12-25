@@ -20,8 +20,11 @@ QUESTIONS = {
 }
 
 
-def image_path(name):
-    return str(HERE / "images" / f"{name}.png")
+def image_path(image):
+    """Accept the name of a generated test image, or the path of any other one."""
+    if isinstance(image, Path):
+        return str(image)
+    return str(HERE / "images" / f"{image}.png")
 
 
 class Ollama:
@@ -37,14 +40,14 @@ class Ollama:
             time.sleep(0.2)
         self.client.generate(model=self.model)
 
-    def ask(self, name, question):
+    def ask(self, name, question, max_tokens=MAX_TOKENS):
         reply = self.client.chat(
             model=self.model,
             messages=[
                 {"role": "user", "content": question, "images": [image_path(name)]}
             ],
             think=False,
-            options={"temperature": 0, "num_predict": MAX_TOKENS, "num_ctx": 4096},
+            options={"temperature": 0, "num_predict": max_tokens, "num_ctx": 4096},
         )
         tokens_per_second = reply.eval_count / (reply.eval_duration / 1e9)
         return reply.message.content.strip(), reply.eval_count, tokens_per_second
@@ -74,18 +77,22 @@ class Mlx:
         self.lib = mlx_vlm
         self.model, self.processor = mlx_vlm.load(self.name)
 
-    def ask(self, name, question):
+    def ask(self, name, question, max_tokens=MAX_TOKENS):
         from mlx_vlm.prompt_utils import apply_chat_template
 
         prompt = apply_chat_template(
-            self.processor, self.model.config, question, num_images=1
+            self.processor,
+            self.model.config,
+            question,
+            num_images=1,
+            enable_thinking=False,
         )
         reply = self.lib.generate(
             self.model,
             self.processor,
             prompt,
             image=image_path(name),
-            max_tokens=MAX_TOKENS,
+            max_tokens=max_tokens,
             temperature=0,
         )
         self.peak = max(self.peak, reply.peak_memory)
