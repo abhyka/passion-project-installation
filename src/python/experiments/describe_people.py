@@ -13,11 +13,11 @@ import statistics
 import time
 from collections import defaultdict
 
-from compare_models import HERE, Mlx, Ollama
+import write_people_report
+from compare_models import Mlx, Ollama
+from write_people_report import DATA, FIELDS
 
-DATA = HERE.parents[2] / "data"
 MAX_TOKENS = 700
-FIELDS = ("doing", "clothing", "hair", "skin", "keywords")
 QUESTION = """Describe every clearly visible person in this photo.
 Only describe what you can see. Do not guess names, and write "not visible" if you
 cannot see something.
@@ -76,11 +76,13 @@ def main():
     backend.load()
     backend.ask("shapes", "What is this?", 20)  # warm up, so the first photo is fair
 
+    photos = choose_photos(args.per_class)
     answers = []
-    for name, label in choose_photos(args.per_class):
+    for number, (name, label) in enumerate(photos, 1):
         start = time.perf_counter()
         photo = DATA / "har" / "train" / name
         text, tokens, speed = backend.ask(photo, QUESTION, MAX_TOKENS)
+        people = read_people(text)
         answers.append(
             {
                 "file": name,
@@ -88,16 +90,24 @@ def main():
                 "seconds": round(time.perf_counter() - start, 2),
                 "tokens": tokens,
                 "tokens_per_second": round(speed, 1),
-                "people": read_people(text),
+                "people": people,
                 "answer": text,
             }
         )
+        found = "broken answer" if people is None else f"{len(people)} people"
+        seconds = answers[-1]["seconds"]
+        print(f"  {number}/{len(photos)} {name}: {found}, {seconds} s", flush=True)
+        save(args, backend, answers, len(photos))
+        write_people_report.write(args.run)  # update the page after every photo
 
+
+def save(args, backend, answers, planned):
     described = [p for a in answers for p in a["people"] or []]
     result = {
         "backend": args.backend,
         "model": args.model,
         "question": QUESTION,
+        "photos_planned": planned,
         "photos": len(answers),
         "photos_with_people": sum(bool(a["people"]) for a in answers),
         "broken_answers": sum(a["people"] is None for a in answers),
@@ -114,11 +124,6 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     name = f"{args.backend}-{args.model.split('/')[-1].replace(':', '-')}.json"
     (out / name).write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n")
-    print(
-        json.dumps(
-            {k: v for k, v in result.items() if k not in ("answers", "question")}
-        )
-    )
 
 
 if __name__ == "__main__":
