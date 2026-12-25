@@ -22,3 +22,9 @@ but do the same thing?
 
 This needs photos where only the appearance changes, and the action, pose,
 setting and light stay the same.
+
+## Rule for comparing A and B
+
+A and B get the same prompt and the same model. Only the input changes: movement
+for A, the full image for B. The prompt of the current test asks about clothing,
+hair and skin, which A cannot see, so it is only for testing B.
