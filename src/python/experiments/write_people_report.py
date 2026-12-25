@@ -8,7 +8,11 @@ import html
 import json
 import sys
 
-from describe_people import DATA, FIELDS
+from compare_models import HERE
+
+DATA = HERE.parents[2] / "data"
+FIELDS = ("doing", "clothing", "hair", "skin", "keywords")
+MODELS_IN_TEST = 4
 
 STYLE = """body{font:15px system-ui;margin:2rem;color:#1b1b1b;background:#fff}
 article{border-top:1px solid #ccc;padding:1.5rem 0}
@@ -58,8 +62,8 @@ def describe(answer, model, run):
     return body
 
 
-def main():
-    run = sys.argv[1]
+def write(run):
+    """Write the page, also while a test is still running."""
     files = sorted((DATA / "results" / run).glob("*.json"))
     results = sorted((json.loads(f.read_text()) for f in files), key=heading)
     names = [heading(r) for r in results]
@@ -71,9 +75,13 @@ def main():
         totals += f"</tr><tr><th>{name}</th>{cells}"
 
     articles = []
-    for i, first in enumerate(results[0]["answers"]):
+    longest = max(results, key=lambda r: len(r["answers"]))
+    for i, first in enumerate(longest["answers"]):
         columns = ""
         for name, result in zip(names, results, strict=True):
+            if i >= len(result["answers"]):
+                columns += f"<section><h3>{name}</h3><p>Not tested yet.</p></section>"
+                continue
             answer = result["answers"][i]
             assert answer["file"] == first["file"]
             columns += (
@@ -87,8 +95,14 @@ def main():
             "</article>"
         )
 
-    page = f"""<!doctype html><html lang=en><meta charset=utf-8><title>{run}</title>
+    done = sum(len(r["answers"]) for r in results)
+    planned = MODELS_IN_TEST * results[0]["photos_planned"]
+    status = "Finished" if done >= planned else "Running, this page reloads by itself"
+    reload = "" if done >= planned else "<meta http-equiv=refresh content=15>"
+    page = f"""<!doctype html><html lang=en><meta charset=utf-8>{reload}
+<title>{run}</title>
 <style>{STYLE}</style><h1>View B: people in photos</h1>
+<p><b>{status}: {done} of {planned} answers.</b></p>
 <p>Private copy, do not publish. The photos show real people and belong to their makers.
 Dataset: Human Action Recognition (HAR) Dataset by Meet Nagadia on Kaggle.
 Licence: "Database: Open Database, Contents: © Original Authors".</p>
@@ -96,8 +110,7 @@ Licence: "Database: Open Database, Contents: © Original Authors".</p>
 <table>{totals}</tr></table>{"".join(articles)}<script>{SCRIPT}</script></html>"""
     out = DATA / f"{run}.html"
     out.write_text(page)
-    print(f"Saved data/{out.name}")
 
 
 if __name__ == "__main__":
-    main()
+    write(sys.argv[1])
