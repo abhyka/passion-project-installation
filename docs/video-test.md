@@ -22,6 +22,20 @@ this repository.
 - Even a plain figure has an appearance: three to four of the five keywords were
   about its colour or the 3D look, not the movement.
 
+## Asking about the movement or the feeling
+
+Same model, three ways of asking for five keywords (questions in
+`src/python/experiments/ask_clip.py`).
+
+| Clip | Plain question | What the movement expresses | Feeling and reason |
+| --- | --- | --- | --- |
+| Mixamo dance, 4 s | pink, human, robot, dancing, 3D | dancing, energetic, rhythmic, graceful, expressive | energetic, dynamic, confident, active, engaged |
+| Stick figure, standing still | not asked | jumping, bouncing, rebounding, leaping, springing | tired, stiff, uncomfortable, strained, exhausted |
+
+- Asking about movement removed the words about colour and 3D.
+- The model also gave confident words for a figure that did not move at all. These
+  words are the model's guesses, not facts about the person.
+
 ## Stick figure clips
 
 Six clips of 3 seconds, drawn by `src/python/experiments/test_video.py`.
