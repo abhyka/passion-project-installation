@@ -37,8 +37,8 @@ Run on a MacBook Air M3 with 16 GB of memory.
   Whether they are right still has to be checked by hand.
 - **Same model, different answers:** Gemma named far fewer actions in Ollama than
   in MLX. The two use differently compressed versions, but the cause is not known.
-- **Timing:** other light work ran on the Mac during the test, so the times are
-  approximate.
+- **Timing:** the Mac ran on battery and did other light work during the test, so
+  the times are approximate.
 
 The photos and the descriptions of people stay on the test computer and are not
 published.
