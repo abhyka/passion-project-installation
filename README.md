@@ -7,8 +7,9 @@ in its own repository:
 
 ## Stack
 
-To be decided. Once chosen, document here the software, hardware and versions
-the piece runs on.
+- **Python 3.15** in `src/python`: uv (packages), ruff (code checks), pytest (tests)
+
+Hardware is to be decided.
 
 ## Layout
 
@@ -20,7 +21,17 @@ the piece runs on.
 
 ## Setup
 
-How to install and run the piece on a fresh machine. To be written.
+On a Mac with [Homebrew](https://brew.sh).
+
+Python:
+
+```bash
+brew install uv
+cd src/python
+uv sync              # install Python packages into .venv
+uv run pytest        # run the tests
+uv run ruff check .  # check the code
+```
 
 ## On site
 
