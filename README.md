@@ -8,6 +8,8 @@ in its own repository:
 ## Stack
 
 - **Python 3.15** in `src/python`: uv (packages), ruff (code checks), pytest (tests)
+- **JavaScript** in `src/js`: Vite (dev server and build), ESLint (code checks),
+  Vitest (tests)
 
 Hardware is to be decided.
 
@@ -21,7 +23,7 @@ Hardware is to be decided.
 
 ## Setup
 
-On a Mac with [Homebrew](https://brew.sh).
+On a Mac with [Homebrew](https://brew.sh) and Node.js >= 22.23.4.
 
 Python:
 
@@ -31,6 +33,16 @@ cd src/python
 uv sync              # install Python packages into .venv
 uv run pytest        # run the tests
 uv run ruff check .  # check the code
+```
+
+JavaScript:
+
+```bash
+cd src/js
+npm install
+npm run dev          # start the local dev server
+npm test             # run the tests
+npm run lint         # check the code
 ```
 
 ## On site
