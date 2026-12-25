@@ -3,7 +3,7 @@
 The installation for the Seen Twice passion project. The dev-log website lives
 in its own repository:
 [passion-project-website](https://github.com/abhyka/passion-project-website)
-([live site](https://abhyka.github.io/passion-project-website/)).
+([live site](https://seen-twice.vercel.app)).
 
 ## Stack
 
