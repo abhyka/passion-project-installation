@@ -1,11 +1,12 @@
-"""Ask Qwen3.5 the same questions about one or more video clips or images.
+"""Ask a model in MLX the same questions about one or more video clips or images.
 
 Usage, from src/python:
-    uv run --group compare python experiments/ask_clip.py OUTPUT.json CLIP [CLIP ...]
+    uv run --group compare python experiments/ask_clip.py FILE [FILE ...]
+        [--model mlx-community/NAME] [--save OUTPUT.json]
 """
 
+import argparse
 import json
-import sys
 import time
 from pathlib import Path
 
@@ -21,10 +22,15 @@ QUESTIONS = {
 
 
 def main():
-    out, *paths = map(Path, sys.argv[1:])
-    model, processor = mlx_vlm.load(MODEL)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("files", nargs="+", type=Path)
+    parser.add_argument("--model", default=MODEL)
+    parser.add_argument("--save", type=Path)
+    args = parser.parse_args()
+
+    model, processor = mlx_vlm.load(args.model)
     answers = []
-    for path in paths:
+    for path in args.files:
         video = path.suffix in (".mp4", ".mov")
         media = (
             {"video": [str(path)], "fps": SAMPLE_FPS} if video else {"image": str(path)}
@@ -48,8 +54,9 @@ def main():
                 }
             )
             print(json.dumps(answers[-1]), flush=True)
-    result = {"model": MODEL, "sample_fps": SAMPLE_FPS, "questions": QUESTIONS}
-    out.write_text(json.dumps(result | {"answers": answers}, indent=2) + "\n")
+    if args.save:
+        result = {"model": args.model, "sample_fps": SAMPLE_FPS, "questions": QUESTIONS}
+        args.save.write_text(json.dumps(result | {"answers": answers}, indent=2) + "\n")
 
 
 if __name__ == "__main__":
