@@ -3,8 +3,10 @@
 Tested on 25 December 2026 with Qwen3.5 9B in MLX, on a MacBook Air M3 with
 16 GB of memory. The model saw two frames per second. Ollama only accepts images.
 
-**Times:** the Mac was on a nearly empty battery or charging, and ran slower than
-normal. Do not use these times to choose. They have to be measured again.
+**Times:** the A and B times below were measured on power, with the battery at 80%.
+The Mac slows down when it works for a long time: the same 4 second clip took 9
+seconds at first and 17 seconds three questions later. The cause is probably heat,
+because this Mac has no fan, but that was not measured.
 
 ## Mixamo clip
 
@@ -50,6 +52,13 @@ These figures were very simple. A real skeleton from motion tracking may do bett
 
 ## A and B at the same time
 
-One loaded model can answer both in one go. In nearly all pairs the answers were
-exactly the same as when taking turns. It was about 10 to 25% faster in most
-pairs, but see the note about times above.
+One loaded model can answer both in one go. Measured with five pairs of a stick
+figure (A) and a photo (B), both as still images, with a short keyword prompt.
+
+| | Typical time for A and B together |
+| --- | --- |
+| In turns | 10.5 s |
+| Same time | 7.6 s |
+
+The same time was faster for every pair, by 19 to 29%. Nine of the ten answers were
+exactly the same as when taking turns. This still has to be tested with video.
