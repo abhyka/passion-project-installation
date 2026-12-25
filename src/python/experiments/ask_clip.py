@@ -24,8 +24,8 @@ QUESTIONS = {
     "keywords": KEYWORDS,
     "movement": "Look at how each person moves. Give five single words for what the "
     "movement expresses." + AS_JSON,
-    "feeling": "Look at how each person moves. What might they be feeling, and why might "
-    "they move like this? Give five single words for each person." + AS_JSON,
+    "feeling": "Look at how each person moves. What might they be feeling, and why "
+    "might they move like this? Give five single words for each person." + AS_JSON,
 }
 
 
