@@ -64,8 +64,17 @@ One issue at a time, with three roles. Start it in Claude Code with `/issue NUMB
 2. The **coder** writes code until `./check.sh` passes. It can't edit the tests.
 3. The **reviewer** is a separate Claude that comments on the pull request. Abh merges.
 
-The rules are in `CLAUDE.md`, `REVIEW.md` and `.claude/`. The reviewer is off until it is
-set up, see `.github/workflows/claude-review.yml`.
+The rules are in `CLAUDE.md`, `REVIEW.md` and `.claude/`. The reviewer comments
+once, when a pull request opens, and only gives advice. Its setup is in
+`.github/workflows/claude-review.yml`.
+
+## Planning with grill-me
+
+Type `/grill-me` in Claude Code, followed by a plan or idea. Claude asks questions in
+rounds, each with a suggested answer, until the plan is clear. It uses the `grilling` skill.
+
+Both skills are by Matt Pocock ([mattpocock/skills](https://github.com/mattpocock/skills),
+MIT licence, copy in `.claude/skills/`). `skills-lock.json` records the installed version.
 
 ## Vision models
 
