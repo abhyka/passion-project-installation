@@ -67,6 +67,14 @@ One issue at a time, with three roles. Start it in Claude Code with `/issue NUMB
 The rules are in `CLAUDE.md`, `REVIEW.md` and `.claude/`. The reviewer is off until it is
 set up, see `.github/workflows/claude-review.yml`.
 
+## Planning with grill-me
+
+Type `/grill-me` in Claude Code, followed by a plan or idea. Claude asks questions in
+rounds, each with a suggested answer, until the plan is clear. It uses the `grilling` skill.
+
+Both skills are by Matt Pocock ([mattpocock/skills](https://github.com/mattpocock/skills),
+MIT licence, copy in `.claude/skills/`). `skills-lock.json` records the installed version.
+
 ## Vision models
 
 The models run on the Mac itself, so no images are sent to the internet. There are
