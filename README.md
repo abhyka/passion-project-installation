@@ -64,8 +64,9 @@ One issue at a time, with three roles. Start it in Claude Code with `/issue NUMB
 2. The **coder** writes code until `./check.sh` passes. It can't edit the tests.
 3. The **reviewer** is a separate Claude that comments on the pull request. Abh merges.
 
-The rules are in `CLAUDE.md`, `REVIEW.md` and `.claude/`. The reviewer is off until it is
-set up, see `.github/workflows/claude-review.yml`.
+The rules are in `CLAUDE.md`, `REVIEW.md` and `.claude/`. The reviewer comments
+once, when a pull request opens, and only gives advice. Its setup is in
+`.github/workflows/claude-review.yml`.
 
 ## Planning with grill-me
 
