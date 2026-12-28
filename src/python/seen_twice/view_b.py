@@ -18,8 +18,9 @@ START = "Space: ask   q: quit"
 
 def describe(text):
     """Turn the answer into one line per person, keywords separated by commas."""
+    start, end = text.find("{"), text.rfind("}")  # skips a Markdown code block
     try:
-        people = json.loads(text)["people"]
+        people = json.loads(text[start : end + 1])["people"]
         lines = [", ".join(person["keywords"]) for person in people]
     except ValueError, KeyError, TypeError:
         return "No usable answer"
