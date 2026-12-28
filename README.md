@@ -145,7 +145,9 @@ not in git: never commit photos or descriptions of people.
 The live view B test opens the webcam. It watches for 4 seconds, asks the model for five
 keywords about each person in that clip, and starts again, while the video keeps playing. `q`
 closes the window. Run it in the macOS Terminal app, which asks for camera access the first
-time; VS Code's terminal may not ask. Nothing is saved.
+time; VS Code's terminal may not ask. Nothing is saved, unless you add `--keep`: then every clip
+and its answer go to `data/live/`. Only use it when everyone in view has agreed, and delete the
+folder when the tests are done.
 
 ### Try another model
 
