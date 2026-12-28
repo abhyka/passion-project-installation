@@ -13,6 +13,7 @@ import statistics
 import time
 from collections import defaultdict
 from datetime import datetime
+from pathlib import Path
 
 import write_people_report
 from models import Mlx, Ollama
@@ -75,12 +76,11 @@ def main():
 
     backend = {"ollama": Ollama, "mlx": Mlx}[args.backend](args.model)
     backend.load()
-    photos = choose_photos(args.per_class)
-    # Warm up, so the first photo is fair. The last photo, because a model may
-    # remember the image it saw just before.
-    backend.ask(DATA / "har" / "train" / photos[-1][0], "What is this?", 20)
+    # Warm up with a simple drawing, so the first photo is fair.
+    backend.ask(Path(__file__).with_name("warm_up.png"), "What is this?", 20)
 
     started = datetime.now().isoformat(timespec="seconds")
+    photos = choose_photos(args.per_class)
     answers = []
     for number, (name, label) in enumerate(photos, 1):
         start = time.perf_counter()
