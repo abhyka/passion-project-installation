@@ -1,5 +1,8 @@
 # Can Qwen3.5 read video, and look at A and B at the same time?
 
+> The scripts, images and answers of this test were removed on 28 December 2026.
+> They are still in [this older version](https://github.com/abhyka/passion-project-installation/tree/53dfef2/src/python/experiments).
+
 Tested on 25 December 2026 with Qwen3.5 9B in MLX, on a MacBook Air M3 with
 16 GB of memory. The model saw two frames per second. Ollama only accepts images.
 

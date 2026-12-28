@@ -12,7 +12,7 @@ action, setting, light and pose.
 - **Models:** Qwen3.5 9B and Gemma 4 E4B, each in Ollama and in MLX
 - **Photos:** 30 random photos, two for each of 15 actions. See
   [datasets.md](datasets.md) for the source and licence.
-- **Prompt:** in `src/python/experiments/describe_people.py`
+- **Prompt:** in `src/python/experiments/photo_test/describe_people.py`
 - **Judging:** the dataset only gives the action. A person checks the rest by hand.
 
 ## Results, 25 December 2026

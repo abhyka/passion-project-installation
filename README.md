@@ -16,9 +16,13 @@ Hardware is to be decided.
 ## Layout
 
 ```
-├── src/      # code and text files: scripts, shaders, externalised modules
-├── assets/   # media the piece uses (track with Git LFS)
-└── docs/     # pitch, research, sketches and other process material
+├── src/python/
+│   ├── experiments/live_view_b.py  # start here: view B with the real camera and model
+│   ├── seen_twice/                 # the app: what happens, and in which order
+│   ├── experiments/photo_test/     # compare models on photos
+│   └── tests/                      # automatic tests, with a fake model
+├── src/js/                         # the wall and screen, still a starter page
+└── docs/                           # pitch, test results and other process material
 ```
 
 ## Setup
@@ -110,15 +114,6 @@ With 16 GB of memory, load one model at a time and keep the Mac plugged in.
 
 ### Use
 
-Run these from `src/python`. Ask about your own images or video clips, in MLX:
-
-```bash
-uv run --group compare python experiments/ask_clip.py photo.png dance.mp4
-```
-
-The questions are in `QUESTIONS` in that file. Keep clips to about 4 seconds, because
-longer ones are much slower.
-
 Ask about one image in Ollama:
 
 ```bash
@@ -131,16 +126,13 @@ ollama stop qwen3.5:9b-q4_K_M   # free the memory
 
 | Test | Command, from `src/python` |
 | --- | --- |
-| Drawings, any model | `uv run --group compare python experiments/compare_models.py mlx MODEL` (or `ollama MODEL`) |
-| People in photos, all models | `bash experiments/run_people_test.sh RUN_NAME` |
-| Scores of a people test | `uv run --group compare python experiments/score_people.py RUN_NAME` |
-| Stick figure videos | `uv run --group compare python experiments/test_video.py` |
-| A and B at the same time | `uv run --group compare python experiments/test_same_time.py` |
 | View B, live from the webcam | `uv run --group compare python experiments/live_view_b.py` |
+| People in photos, all models | `bash experiments/photo_test/run_people_test.sh RUN_NAME` |
+| Scores of a people test | `uv run --group compare python experiments/photo_test/score_people.py RUN_NAME` |
 
-The people test and the A and B test need the photos from [docs/datasets.md](docs/datasets.md)
-in `data/har/`. The photo report is saved as `data/RUN_NAME.html`. The `data/` folder is
-not in git: never commit photos or descriptions of people.
+The people test needs the photos from [docs/datasets.md](docs/datasets.md) in `data/har/`.
+The photo report is saved as `data/RUN_NAME.html`. The `data/` folder is not in git: never
+commit photos or descriptions of people.
 
 The live view B test opens the webcam. It watches for 4 seconds, asks the model for five
 keywords about each person in that clip, and starts again, while the video keeps playing. `q`
@@ -154,13 +146,13 @@ folder when the tests are done.
 1. Find a model that can read images, in the [Ollama library](https://ollama.com/search?c=vision)
    or at [mlx-community](https://huggingface.co/mlx-community). Choose a download below about
    7 GB for a Mac with 16 GB of memory.
-2. Try it on one image: add `--model mlx-community/NAME` to the `ask_clip.py` command, or use
-   `ollama run NAME`.
+2. Try it on one image with `ollama run NAME`, as above.
 3. For the full test, add a `test_model ollama NAME` or `test_model mlx NAME` line to
-   `experiments/run_people_test.sh`.
+   `experiments/photo_test/run_people_test.sh`.
 
-Results so far: [drawings](docs/model-comparison.md), [people](docs/view-b-test.md) and
-[video](docs/video-test.md).
+Results of 25 December: [people](docs/view-b-test.md), [drawings](docs/model-comparison.md) and
+[video](docs/video-test.md). The scripts of the last two were removed; each page says where to
+find them.
 
 ## On site
 
