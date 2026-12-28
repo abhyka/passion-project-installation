@@ -142,9 +142,10 @@ The people test and the A and B test need the photos from [docs/datasets.md](doc
 in `data/har/`. The photo report is saved as `data/RUN_NAME.html`. The `data/` folder is
 not in git: never commit photos or descriptions of people.
 
-The live view B test opens the webcam. Space asks the model for five keywords about each
-person, `q` closes the window. Run it in the macOS Terminal app, which asks for camera access
-the first time; VS Code's terminal may not ask. Nothing is saved.
+The live view B test opens the webcam. It watches for 4 seconds, asks the model for five
+keywords about each person in that clip, and starts again, while the video keeps playing. `q`
+closes the window. Run it in the macOS Terminal app, which asks for camera access the first
+time; VS Code's terminal may not ask. Nothing is saved.
 
 ### Try another model
 
