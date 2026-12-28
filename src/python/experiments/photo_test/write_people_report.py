@@ -7,10 +7,9 @@ The page is saved as data/RUN.html. Git ignores data/, so it stays on this compu
 import html
 import json
 import sys
+from pathlib import Path
 
-from compare_models import HERE
-
-DATA = HERE.parents[2] / "data"
+DATA = Path(__file__).resolve().parents[4] / "data"
 FIELDS = ("doing", "clothing", "hair", "skin", "keywords")
 MODELS_IN_TEST = 4
 

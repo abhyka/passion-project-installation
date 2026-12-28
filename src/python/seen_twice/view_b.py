@@ -13,7 +13,7 @@ import sys
 import threading
 import time
 
-# Exactly the question in experiments/test_same_time.py: A and B must get the same one.
+# View A must get exactly the same question later, or the two can't be compared.
 QUESTION = """Give five single words that describe each person, from left to right.
 Reply with JSON only, in this form:
 {"people": [{"keywords": ["word", "word", "word", "word", "word"]}]}"""
