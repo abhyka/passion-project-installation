@@ -8,6 +8,7 @@ import re
 
 import pytest
 from fake_model import FakeModel
+
 from seen_twice.view_b import QUESTION, run
 
 # Copied exactly from experiments/test_same_time.py, which needs mlx_vlm to import.
@@ -127,6 +128,16 @@ def test_answer_shows_how_many_seconds_it_took():
     window = FakeWindow("ask")
     run(FakeCamera(), FakeModel(answer(FIRST)), window)
     assert re.search(r"\d+(\.\d+)?\s*(s|sec|seconds?)\b", window.messages[-1])
+
+
+def test_answer_in_a_json_code_block_shows_the_keywords():
+    window = FakeWindow("ask")
+    fenced = "```json\n" + answer(FIRST, SECOND) + "\n```"
+    run(FakeCamera(), FakeModel(fenced), window)
+    message = window.messages[-1]
+    assert ", ".join(FIRST) in message
+    assert ", ".join(SECOND) in message
+    assert "No usable answer" not in message
 
 
 def test_no_camera_image_stops_with_a_permission_message():
