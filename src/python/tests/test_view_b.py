@@ -23,7 +23,7 @@ from fake_model import FakeModel
 
 from seen_twice.view_b import QUESTION, run
 
-# Copied exactly from experiments/test_same_time.py, which needs mlx_vlm to import.
+# The agreed question, copied here so an accidental change is noticed.
 EXPECTED = """Give five single words that describe each person, from left to right.
 Reply with JSON only, in this form:
 {"people": [{"keywords": ["word", "word", "word", "word", "word"]}]}"""
@@ -252,7 +252,7 @@ def test_every_round_asks_the_same_question():
     assert [question for _, question in model.questions] == [EXPECTED, EXPECTED]
 
 
-def test_question_is_the_same_as_in_the_same_time_test():
+def test_question_is_the_agreed_one():
     assert QUESTION == EXPECTED
 
 

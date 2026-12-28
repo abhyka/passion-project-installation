@@ -1160,7 +1160,6 @@ source = { virtual = "." }
 compare = [
     { name = "mlx-vlm" },
     { name = "ollama" },
-    { name = "pillow" },
 ]
 dev = [
     { name = "pytest" },
@@ -1173,7 +1172,6 @@ dev = [
 compare = [
     { name = "mlx-vlm", specifier = ">=0.8" },
     { name = "ollama", specifier = ">=0.6.5" },
-    { name = "pillow", specifier = ">=13.0.0" },
 ]
 dev = [
     { name = "pytest", specifier = ">=9.2.0" },

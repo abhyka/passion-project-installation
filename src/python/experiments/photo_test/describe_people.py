@@ -13,9 +13,10 @@ import statistics
 import time
 from collections import defaultdict
 from datetime import datetime
+from pathlib import Path
 
 import write_people_report
-from compare_models import Mlx, Ollama
+from models import Mlx, Ollama
 from write_people_report import DATA, FIELDS
 
 MAX_TOKENS = 1500
@@ -75,7 +76,8 @@ def main():
 
     backend = {"ollama": Ollama, "mlx": Mlx}[args.backend](args.model)
     backend.load()
-    backend.ask("shapes", "What is this?", 20)  # warm up, so the first photo is fair
+    # Warm up with a simple drawing, so the first photo is fair.
+    backend.ask(Path(__file__).with_name("warm_up.png"), "What is this?", 20)
 
     started = datetime.now().isoformat(timespec="seconds")
     photos = choose_photos(args.per_class)

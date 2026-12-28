@@ -1,5 +1,8 @@
 # Local vision model comparison
 
+> The scripts, images and answers of this test were removed on 28 December 2026.
+> They are still in [this older version](https://github.com/abhyka/passion-project-installation/tree/53dfef2/src/python/experiments).
+
 First test, 25 December 2026, on a MacBook Air M3 with 16 GB of memory. Each
 model answered one question about each of five generated images, in three
 rounds, with temperature 0. No photos of people were used.

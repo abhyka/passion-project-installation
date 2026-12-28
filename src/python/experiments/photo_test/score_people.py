@@ -1,7 +1,7 @@
 """Count how complete the answers of a people test are, without showing any answer.
 
 Usage, from src/python:
-    python experiments/score_people.py RUN_NAME
+    python experiments/photo_test/score_people.py RUN_NAME
 
 The action check is rough: it only looks for a word that fits the photo's label
 (such as "cycl" or "bik" for cycling) in what the model wrote.

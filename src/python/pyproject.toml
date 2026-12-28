@@ -9,7 +9,6 @@ dependencies = []
 compare = [
     "mlx-vlm>=0.8",
     "ollama>=0.6.5",
-    "pillow>=13.0.0",
 ]
 dev = [
     "pytest>=9.2.0",
@@ -20,7 +19,7 @@ dev = [
 package = false
 
 [tool.pytest.ini_options]
-pythonpath = [".", "experiments"]
+pythonpath = [".", "experiments/photo_test"]
 testpaths = ["tests"]
 
 [tool.ruff.lint]
