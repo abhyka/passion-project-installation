@@ -136,10 +136,16 @@ ollama stop qwen3.5:9b-q4_K_M   # free the memory
 | Scores of a people test | `uv run --group compare python experiments/score_people.py RUN_NAME` |
 | Stick figure videos | `uv run --group compare python experiments/test_video.py` |
 | A and B at the same time | `uv run --group compare python experiments/test_same_time.py` |
+| View B, live from the webcam | `uv run --group compare python experiments/live_view_b.py` |
 
 The people test and the A and B test need the photos from [docs/datasets.md](docs/datasets.md)
 in `data/har/`. The photo report is saved as `data/RUN_NAME.html`. The `data/` folder is
 not in git: never commit photos or descriptions of people.
+
+The live view B test opens the webcam. It watches for 4 seconds, asks the model for five
+keywords about each person in that clip, and starts again, while the video keeps playing. `q`
+closes the window. Run it in the macOS Terminal app, which asks for camera access the first
+time; VS Code's terminal may not ask. Nothing is saved.
 
 ### Try another model
 
